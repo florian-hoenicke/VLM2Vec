@@ -10,7 +10,7 @@
     "reported_by": "Jina AI",
     "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano",
     "model_sha": "5a7c4e45f779fb42a58ca9b10d4c28001024014a",
-    "report_generated_date": "2026-12-11T14:00:00.000000"
+    "report_generated_date": "2026-12-16T13:20:52.723102"
   },
   "metrics": {
     "image": {
@@ -55,17 +55,17 @@
         "num_candidates": 6850
       },
       "HatefulMemes": {
-        "hit@1": 0.519,
+        "hit@1": 0.512,
         "num_queries": 1000,
         "num_candidates": 2
       },
       "ImageNet-1K": {
-        "hit@1": 0.605,
+        "hit@1": 0.393,
         "num_queries": 1000,
         "num_candidates": 1000
       },
       "ImageNet-A": {
-        "hit@1": 0.286,
+        "hit@1": 0.101,
         "num_queries": 1000,
         "num_candidates": 1000
       },
@@ -115,7 +115,7 @@
         "num_candidates": 5001
       },
       "ObjectNet": {
-        "hit@1": 0.541,
+        "hit@1": 0.459,
         "num_queries": 1000,
         "num_candidates": 113
       },
@@ -202,12 +202,12 @@
     },
     "video": {
       "ActivityNetQA": {
-        "hit@1": 0.514,
+        "hit@1": 0.509,
         "num_queries": 631,
         "num_candidates": 2
       },
       "Breakfast": {
-        "hit@1": 0.3695150115473441,
+        "hit@1": 0.3094688221709007,
         "num_queries": 433,
         "num_candidates": 10
       },
@@ -222,7 +222,7 @@
         "num_candidates": 1004
       },
       "EgoSchema": {
-        "hit@1": 0.466,
+        "hit@1": 0.312,
         "num_queries": 384,
         "num_candidates": 1917
       },
@@ -247,7 +247,7 @@
         "num_candidates": 670
       },
       "MVBench": {
-        "hit@1": 0.39925,
+        "hit@1": 0.3755,
         "num_queries": 351,
         "num_candidates": 749
       },
@@ -257,7 +257,7 @@
         "num_candidates": 961
       },
       "NExTQA": {
-        "hit@1": 0.422232601588043,
+        "hit@1": 0.3674684726763195,
         "num_queries": 3288,
         "num_candidates": 10166
       },
@@ -272,7 +272,7 @@
         "num_candidates": 18620
       },
       "UCF101": {
-        "hit@1": 0.734,
+        "hit@1": 0.562,
         "num_queries": 1000,
         "num_candidates": 101
       },
@@ -282,7 +282,7 @@
         "num_candidates": 4478
       },
       "Video-MME": {
-        "hit@1": 0.3474074074074074,
+        "hit@1": 0.32,
         "num_queries": 1152,
         "num_candidates": 4003
       },
@@ -436,7 +436,7 @@
         "num_candidates": 402
       },
       "CREMA-D": {
-        "hit@1": 0.39774254232733136,
+        "hit@1": 0.34385917764041923,
         "num_queries": 7442,
         "num_candidates": 6
       },
@@ -466,12 +466,12 @@
         "num_candidates": 10000
       },
       "SpeechCommands": {
-        "hit@1": 0.914,
+        "hit@1": 0.876,
         "num_queries": 1000,
         "num_candidates": 36
       },
       "TUTSound": {
-        "hit@1": 0.4779969650986343,
+        "hit@1": 0.4279210925644917,
         "num_queries": 659,
         "num_candidates": 1859
       },
@@ -503,9 +503,9 @@
         "ndcg_linear@5": 0.3044800557605707
       },
       "Biology": {
-        "hit@1": 0.17475728155339806,
+        "hit@1": 0.1262135922330097,
         "num_pred": 103,
-        "ndcg_linear@5": 0.1613237159203247
+        "ndcg_linear@5": 0.15356293416842443
       },
       "Books": {
         "hit@1": 0.5222222222222223,
@@ -518,9 +518,9 @@
         "ndcg_linear@5": 0.8351101545439072
       },
       "Format-v1": {
-        "hit@1": 0.54,
+        "hit@1": 0.5033333333333333,
         "num_pred": 300,
-        "ndcg_linear@5": 0.5780116519934355
+        "ndcg_linear@5": 0.5391215567949235
       },
       "IIYi-Clinical": {
         "hit@1": 0.18604651162790697,
@@ -613,9 +613,9 @@
         "ndcg_linear@5": 0.7260948095578796
       },
       "NanoQuoraRetrieval": {
-        "hit@1": 0.92,
+        "hit@1": 0.96,
         "num_pred": 50,
-        "ndcg_linear@5": 0.956074993713957
+        "ndcg_linear@5": 0.9538980774879856
       },
       "NanoSCIDOCS": {
         "hit@1": 0.48,
@@ -655,12 +655,12 @@
       "aops": {
         "hit@1": 0.0,
         "num_pred": 111,
-        "ndcg_linear@5": 0.021781821340412694
+        "ndcg_linear@5": 0.006833696003350426
       },
       "biology": {
-        "hit@1": 0.1553398058252427,
+        "hit@1": 0.14563106796116504,
         "num_pred": 103,
-        "ndcg_linear@5": 0.1550518296432273
+        "ndcg_linear@5": 0.15121511664309448
       },
       "core17-instructions": {
         "hit@1": 0.65,
@@ -673,9 +673,9 @@
         "ndcg_linear@5": 0.24925041900540792
       },
       "economics": {
-        "hit@1": 0.0970873786407767,
+        "hit@1": 0.06796116504854369,
         "num_pred": 103,
-        "ndcg_linear@5": 0.12389486602887446
+        "ndcg_linear@5": 0.11577595582763613
       },
       "leetcode": {
         "hit@1": 0.0,
@@ -683,9 +683,9 @@
         "ndcg_linear@5": 0.13395401343663554
       },
       "narrativeqa": {
-        "hit@1": 0.18796057038951094,
+        "hit@1": 0.1734137238013207,
         "num_pred": 10449,
-        "ndcg_linear@5": 0.24390569958923583
+        "ndcg_linear@5": 0.22443737859361618
       },
       "needle": {
         "hit@1": 0.1025,
@@ -698,14 +698,14 @@
         "ndcg_linear@5": 0.48187676445556016
       },
       "passkey": {
-        "hit@1": 0.1175,
+        "hit@1": 0.125,
         "num_pred": 400,
-        "ndcg_linear@5": 0.2698406410237262
+        "ndcg_linear@5": 0.2692599986149607
       },
       "pony": {
-        "hit@1": 0.05357142857142857,
+        "hit@1": 0.03571428571428571,
         "num_pred": 112,
-        "ndcg_linear@5": 0.05048472753417669
+        "ndcg_linear@5": 0.03013854265769408
       },
       "psychology": {
         "hit@1": 0.2079207920792079,
@@ -743,9 +743,9 @@
         "ndcg_linear@5": 0.11553930195415463
       },
       "theoremqa_questions": {
-        "hit@1": 0.04639175257731959,
+        "hit@1": 0.015463917525773196,
         "num_pred": 194,
-        "ndcg_linear@5": 0.110842668995592
+        "ndcg_linear@5": 0.10624205199465313
       },
       "theoremqa_theorems": {
         "hit@1": 0.05263157894736842,
@@ -755,7 +755,7 @@
     },
     "tool": {
       "apibank": {
-        "hit@1": 0.24752475247524752,
+        "hit@1": 0.21782178217821782,
         "num_queries": 101,
         "num_candidates": 37292
       },
@@ -770,17 +770,17 @@
         "num_candidates": 3367
       },
       "autotools-food": {
-        "hit@1": 0.4090909090909091,
+        "hit@1": 0.3181818181818182,
         "num_queries": 22,
         "num_candidates": 37292
       },
       "autotools-music": {
-        "hit@1": 0.46875,
+        "hit@1": 0.34375,
         "num_queries": 32,
         "num_candidates": 37292
       },
       "autotools-weather": {
-        "hit@1": 0.18181818181818182,
+        "hit@1": 0.09090909090909091,
         "num_queries": 11,
         "num_candidates": 37292
       },
@@ -860,7 +860,7 @@
         "num_candidates": 37292
       },
       "t-eval-step": {
-        "hit@1": 0.22,
+        "hit@1": 0.2,
         "num_queries": 50,
         "num_candidates": 37292
       },
@@ -870,7 +870,7 @@
         "num_candidates": 37292
       },
       "taskbench-huggingface": {
-        "hit@1": 0.391304347826087,
+        "hit@1": 0.34782608695652173,
         "num_queries": 23,
         "num_candidates": 3367
       },
@@ -900,12 +900,12 @@
         "num_candidates": 37292
       },
       "toolbench-sam": {
-        "hit@1": 0.06598984771573604,
+        "hit@1": 0.04568527918781726,
         "num_queries": 197,
         "num_candidates": 3367
       },
       "toolemu": {
-        "hit@1": 0.13157894736842105,
+        "hit@1": 0.10526315789473684,
         "num_queries": 38,
         "num_candidates": 37292
       },
@@ -920,7 +920,7 @@
         "num_candidates": 3794
       },
       "toollens": {
-        "hit@1": 0.07961783439490445,
+        "hit@1": 0.07643312101910828,
         "num_queries": 314,
         "num_candidates": 37292
       },
@@ -942,7 +942,7 @@
         "num_candidates": 2840
       },
       "GAE-GUIAct_s2s": {
-        "hit@1": 0.3545835272219637,
+        "hit@1": 0.34946486738017685,
         "num_queries": 2149,
         "num_candidates": 21483
       },

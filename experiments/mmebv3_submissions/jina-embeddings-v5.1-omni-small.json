@@ -10,17 +10,17 @@
     "reported_by": "Jina AI",
     "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small",
     "model_sha": "885eee8e57ca4c8658a890be38088dc3ced635e4",
-    "report_generated_date": "2026-12-11T18:00"
+    "report_generated_date": "2026-12-16T13:20:52.773978"
   },
   "metrics": {
     "image": {
       "A-OKVQA": {
-        "hit@1": 0.087,
+        "hit@1": 0.08,
         "num_queries": 1000,
         "num_candidates": 894
       },
       "CIRR": {
-        "hit@1": 0.089,
+        "hit@1": 0.085,
         "num_queries": 1000,
         "num_candidates": 2197
       },
@@ -45,7 +45,7 @@
         "num_candidates": 3241
       },
       "FashionIQ": {
-        "hit@1": 0.036,
+        "hit@1": 0.027,
         "num_queries": 1000,
         "num_candidates": 5992
       },
@@ -55,17 +55,17 @@
         "num_candidates": 6850
       },
       "HatefulMemes": {
-        "hit@1": 0.531,
+        "hit@1": 0.493,
         "num_queries": 1000,
         "num_candidates": 2
       },
       "ImageNet-1K": {
-        "hit@1": 0.658,
+        "hit@1": 0.502,
         "num_queries": 1000,
         "num_candidates": 1000
       },
       "ImageNet-A": {
-        "hit@1": 0.477,
+        "hit@1": 0.253,
         "num_queries": 1000,
         "num_candidates": 1000
       },
@@ -95,7 +95,7 @@
         "num_candidates": 1002
       },
       "N24News": {
-        "hit@1": 0.493,
+        "hit@1": 0.444,
         "num_queries": 1000,
         "num_candidates": 24
       },
@@ -115,7 +115,7 @@
         "num_candidates": 5001
       },
       "ObjectNet": {
-        "hit@1": 0.658,
+        "hit@1": 0.633,
         "num_queries": 1000,
         "num_candidates": 113
       },
@@ -145,12 +145,12 @@
         "num_candidates": 736
       },
       "TextVQA": {
-        "hit@1": 0.301,
+        "hit@1": 0.196,
         "num_queries": 1000,
         "num_candidates": 3343
       },
       "VOC2007": {
-        "hit@1": 0.782,
+        "hit@1": 0.769,
         "num_queries": 1000,
         "num_candidates": 20
       },
@@ -207,7 +207,7 @@
         "num_candidates": 2
       },
       "Breakfast": {
-        "hit@1": 0.5334872979214781,
+        "hit@1": 0.3163972286374134,
         "num_queries": 433,
         "num_candidates": 10
       },
@@ -222,7 +222,7 @@
         "num_candidates": 1004
       },
       "EgoSchema": {
-        "hit@1": 0.522,
+        "hit@1": 0.514,
         "num_queries": 384,
         "num_candidates": 1917
       },
@@ -247,7 +247,7 @@
         "num_candidates": 670
       },
       "MVBench": {
-        "hit@1": 0.42975,
+        "hit@1": 0.4175,
         "num_queries": 351,
         "num_candidates": 749
       },
@@ -272,7 +272,7 @@
         "num_candidates": 18620
       },
       "UCF101": {
-        "hit@1": 0.852,
+        "hit@1": 0.656,
         "num_queries": 1000,
         "num_candidates": 101
       },
@@ -339,12 +339,12 @@
         "num_corpus": 1538
       },
       "ViDoRe_esg_reports_v2": {
-        "ndcg_linear@5": 0.5240188385900839,
+        "ndcg_linear@5": 0.5189436874236119,
         "num_queries": 57,
         "num_corpus": 1538
       },
       "ViDoRe_esg_reports_v2_multilingual": {
-        "ndcg_linear@5": 0.5305551341129866,
+        "ndcg_linear@5": 0.5031996228157325,
         "num_queries": 228,
         "num_corpus": 1538
       },
@@ -394,7 +394,7 @@
         "num_corpus": 5349
       },
       "ViDoSeek-page-fixed": {
-        "ndcg_linear@5": 0.7894480198972986,
+        "ndcg_linear@5": 0.7760097900923546,
         "num_queries": 1142,
         "num_corpus": 5349
       },
@@ -436,7 +436,7 @@
         "num_candidates": 402
       },
       "CREMA-D": {
-        "hit@1": 0.35474334856221446,
+        "hit@1": 0.3437248051599033,
         "num_queries": 7442,
         "num_candidates": 6
       },
@@ -461,7 +461,7 @@
         "num_candidates": 32
       },
       "SpeechCOCO": {
-        "hit@1": 0.234,
+        "hit@1": 0.225,
         "num_queries": 1000,
         "num_candidates": 10000
       },
@@ -471,12 +471,12 @@
         "num_candidates": 36
       },
       "TUTSound": {
-        "hit@1": 0.48710166919575115,
+        "hit@1": 0.4324734446130501,
         "num_queries": 659,
         "num_candidates": 1859
       },
       "TUTSound(hard)": {
-        "hit@1": 0.03945371775417299,
+        "hit@1": 0.036418816388467376,
         "num_queries": 659,
         "num_candidates": 1859
       },
@@ -490,12 +490,12 @@
       "2wikimqa": {
         "hit@1": 0.5333333333333333,
         "num_pred": 300,
-        "ndcg_linear@5": 0.5822965801215814
+        "ndcg_linear@5": 0.582091225749432
       },
       "Audience-v1": {
         "hit@1": 0.41904761904761906,
         "num_pred": 210,
-        "ndcg_linear@5": 0.44958007290287066
+        "ndcg_linear@5": 0.44906983661403693
       },
       "Bioinformatics": {
         "hit@1": 0.2597402597402597,
@@ -550,12 +550,12 @@
       "MedXpertQA-Exam": {
         "hit@1": 0.05154639175257732,
         "num_pred": 97,
-        "ndcg_linear@5": 0.05142017666340263
+        "ndcg_linear@5": 0.050842405845826014
       },
       "Medical Case": {
-        "hit@1": 0.435,
+        "hit@1": 0.42777777777777776,
         "num_pred": 1800,
-        "ndcg_linear@5": 0.5956845432201499
+        "ndcg_linear@5": 0.594629794634039
       },
       "Medical-Sciences": {
         "hit@1": 0.3181818181818182,
@@ -605,7 +605,7 @@
       "NanoNFCorpus": {
         "hit@1": 0.48,
         "num_pred": 50,
-        "ndcg_linear@5": 0.4280459893630718
+        "ndcg_linear@5": 0.425421887812825
       },
       "NanoNQ": {
         "hit@1": 0.6,
@@ -625,7 +625,7 @@
       "NanoSciFact": {
         "hit@1": 0.72,
         "num_pred": 50,
-        "ndcg_linear@5": 0.7956754208998666
+        "ndcg_linear@5": 0.7879383647551756
       },
       "NanoTouche2020": {
         "hit@1": 0.5918367346938775,
@@ -643,29 +643,29 @@
         "ndcg_linear@5": 0.32315305155859947
       },
       "People": {
-        "hit@1": 0.5822222222222222,
+        "hit@1": 0.5844444444444444,
         "num_pred": 1800,
-        "ndcg_linear@5": 0.7159844803746857
+        "ndcg_linear@5": 0.7148222829982249
       },
       "Source-v1": {
         "hit@1": 0.7166666666666667,
         "num_pred": 300,
-        "ndcg_linear@5": 0.6668685153251587
+        "ndcg_linear@5": 0.666623818623485
       },
       "aops": {
-        "hit@1": 0.009009009009009009,
+        "hit@1": 0.0,
         "num_pred": 111,
-        "ndcg_linear@5": 0.024245405799069232
+        "ndcg_linear@5": 0.014398393950257528
       },
       "biology": {
         "hit@1": 0.21359223300970873,
         "num_pred": 103,
-        "ndcg_linear@5": 0.17835520557933304
+        "ndcg_linear@5": 0.17815554000687484
       },
       "core17-instructions": {
-        "hit@1": 0.5,
+        "hit@1": 0.6,
         "num_pred": 20,
-        "ndcg_linear@5": 0.4647820996763799
+        "ndcg_linear@5": 0.4462302606611095
       },
       "earth_science": {
         "hit@1": 0.29310344827586204,
@@ -673,9 +673,9 @@
         "ndcg_linear@5": 0.28237359103557996
       },
       "economics": {
-        "hit@1": 0.11650485436893204,
+        "hit@1": 0.10679611650485436,
         "num_pred": 103,
-        "ndcg_linear@5": 0.15586111072389866
+        "ndcg_linear@5": 0.15490670751287153
       },
       "leetcode": {
         "hit@1": 0.0,
@@ -683,9 +683,9 @@
         "ndcg_linear@5": 0.1639978813587202
       },
       "narrativeqa": {
-        "hit@1": 0.23313235716336492,
+        "hit@1": 0.23284524834912432,
         "num_pred": 10449,
-        "ndcg_linear@5": 0.28575506421738694
+        "ndcg_linear@5": 0.2856707579341297
       },
       "needle": {
         "hit@1": 0.1,
@@ -703,14 +703,14 @@
         "ndcg_linear@5": 0.2707826094655019
       },
       "pony": {
-        "hit@1": 0.09821428571428571,
+        "hit@1": 0.044642857142857144,
         "num_pred": 112,
-        "ndcg_linear@5": 0.08125351139529169
+        "ndcg_linear@5": 0.035082620996064844
       },
       "psychology": {
-        "hit@1": 0.19801980198019803,
+        "hit@1": 0.15841584158415842,
         "num_pred": 101,
-        "ndcg_linear@5": 0.2161203394851399
+        "ndcg_linear@5": 0.1874576108280761
       },
       "qmsum": {
         "hit@1": 0.14341846758349705,
@@ -728,9 +728,9 @@
         "ndcg_linear@5": 0.49430173681219086
       },
       "stackoverflow": {
-        "hit@1": 0.10256410256410256,
+        "hit@1": 0.06837606837606838,
         "num_pred": 117,
-        "ndcg_linear@5": 0.12100456035142777
+        "ndcg_linear@5": 0.11968788637393296
       },
       "summ_screen_fd": {
         "hit@1": 0.6101190476190477,
@@ -738,9 +738,9 @@
         "ndcg_linear@5": 0.7343876395084614
       },
       "sustainable_living": {
-        "hit@1": 0.10185185185185185,
+        "hit@1": 0.1111111111111111,
         "num_pred": 108,
-        "ndcg_linear@5": 0.13048239772500814
+        "ndcg_linear@5": 0.11460064593278482
       },
       "theoremqa_questions": {
         "hit@1": 0.030927835051546393,
@@ -770,7 +770,7 @@
         "num_candidates": 3367
       },
       "autotools-food": {
-        "hit@1": 0.36363636363636365,
+        "hit@1": 0.3181818181818182,
         "num_queries": 22,
         "num_candidates": 37292
       },
@@ -825,7 +825,7 @@
         "num_candidates": 3367
       },
       "metatool": {
-        "hit@1": 0.39,
+        "hit@1": 0.385,
         "num_queries": 200,
         "num_candidates": 3367
       },
@@ -850,7 +850,7 @@
         "num_candidates": 37292
       },
       "rotbench": {
-        "hit@1": 0.034545454545454546,
+        "hit@1": 0.02727272727272727,
         "num_queries": 550,
         "num_candidates": 37292
       },
@@ -870,7 +870,7 @@
         "num_candidates": 37292
       },
       "taskbench-huggingface": {
-        "hit@1": 0.43478260869565216,
+        "hit@1": 0.391304347826087,
         "num_queries": 23,
         "num_candidates": 3367
       },
@@ -910,17 +910,17 @@
         "num_candidates": 37292
       },
       "tooleyes": {
-        "hit@1": 0.11578947368421053,
+        "hit@1": 0.10526315789473684,
         "num_queries": 95,
         "num_candidates": 37292
       },
       "toolink": {
-        "hit@1": 0.5130784708249497,
+        "hit@1": 0.386317907444668,
         "num_queries": 497,
         "num_candidates": 3794
       },
       "toollens": {
-        "hit@1": 0.12420382165605096,
+        "hit@1": 0.09872611464968153,
         "num_queries": 314,
         "num_candidates": 37292
       },
@@ -947,12 +947,12 @@
         "num_candidates": 21483
       },
       "GAE-GUIAct_t2s": {
-        "hit@1": 0.17170777105630525,
+        "hit@1": 0.1647277803629595,
         "num_queries": 2149,
         "num_candidates": 21483
       },
       "GAE-Mind2Web_q2s": {
-        "hit@1": 0.4392523364485981,
+        "hit@1": 0.42990654205607476,
         "num_queries": 321,
         "num_candidates": 3207
       },
@@ -962,12 +962,12 @@
         "num_candidates": 1261
       },
       "GAE-Mind2Web_s2s": {
-        "hit@1": 0.3426791277258567,
+        "hit@1": 0.3333333333333333,
         "num_queries": 321,
         "num_candidates": 3207
       },
       "GAE-Mind2Web_t2s": {
-        "hit@1": 0.17757009345794392,
+        "hit@1": 0.17133956386292834,
         "num_queries": 321,
         "num_candidates": 3207
       }
