@@ -5,11 +5,11 @@
     "model_size": "0.948",
     "embedding_dimension": 768,
     "max_length_tokens": 8192,
-    "model_release_date": null,
+    "model_release_date": "2026-12-18",
     "data_source": "Self-Reported",
     "reported_by": "Jina AI",
     "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano",
-    "model_sha": "ca8a689b7717e6d56354f88a578acd8a4848b443",
+    "model_sha": "d4ea020f8eaca377ed65d19adb3b97f634bcc48e",
     "report_generated_date": "2026-12-16T13:20:52.723102"
   },
   "metrics": {

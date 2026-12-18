@@ -51,33 +51,33 @@ EXAMPLES = [
 
 EXPERIMENTS = [
     {
-        "path": "exps/vlm2vec/jina-embeddings-v5.1-omni-nano",
+        "path": "exps/vlm2vec/jina-embeddings-v5.1-omni-nano-retrieval",
         "metadata": {
             "model_name": "jina-embeddings-v5.1-omni-nano",
             "model_backbone": "jina-embeddings-v5-omni",
             "model_size": "0.948",
             "embedding_dimension": 768,
             "max_length_tokens": 8192,
-            "model_release_date": None,
+            "model_release_date": "2026-12-18",
             "data_source": "Self-Reported",
             "reported_by": "Jina AI",
             "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano",
-            "model_sha": "ca8a689b7717e6d56354f88a578acd8a4848b443",
+            "model_sha": "d4ea020f8eaca377ed65d19adb3b97f634bcc48e",
         },
     },
     {
-        "path": "exps/vlm2vec/jina-embeddings-v5.1-omni-small",
+        "path": "exps/vlm2vec/jina-embeddings-v5.1-omni-small-retrieval",
         "metadata": {
             "model_name": "jina-embeddings-v5.1-omni-small",
             "model_backbone": "jina-embeddings-v5-omni",
             "model_size": "1.559",
             "embedding_dimension": 1024,
             "max_length_tokens": 32768,
-            "model_release_date": None,
+            "model_release_date": "2026-12-18",
             "data_source": "Self-Reported",
             "reported_by": "Jina AI",
             "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small",
-            "model_sha": "40798e77d7a29e9117e0dd6512afd9218edf4fa3",
+            "model_sha": "2fb374d5d4430a1c833808b40816cb72cd5eaa74",
         },
     },
 ]
