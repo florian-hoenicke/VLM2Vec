@@ -9,7 +9,7 @@
     "data_source": "Self-Reported",
     "reported_by": "Jina AI",
     "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small",
-    "model_sha": "885eee8e57ca4c8658a890be38088dc3ced635e4",
+    "model_sha": "40798e77d7a29e9117e0dd6512afd9218edf4fa3",
     "report_generated_date": "2026-12-16T13:20:52.773978"
   },
   "metrics": {

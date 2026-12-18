@@ -62,7 +62,7 @@ EXPERIMENTS = [
             "data_source": "Self-Reported",
             "reported_by": "Jina AI",
             "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano",
-            "model_sha": "5a7c4e45f779fb42a58ca9b10d4c28001024014a",
+            "model_sha": "ca8a689b7717e6d56354f88a578acd8a4848b443",
         },
     },
     {
@@ -77,7 +77,7 @@ EXPERIMENTS = [
             "data_source": "Self-Reported",
             "reported_by": "Jina AI",
             "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small",
-            "model_sha": "885eee8e57ca4c8658a890be38088dc3ced635e4",
+            "model_sha": "40798e77d7a29e9117e0dd6512afd9218edf4fa3",
         },
     },
 ]
